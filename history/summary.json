@@ -4,17 +4,17 @@
     "url": "https://athe.re/",
     "icon": "https://icons.duckduckgo.com/ip3/athe.re.ico",
     "slug": "short-url-service",
-    "status": "down",
-    "uptime": "77.71%",
-    "uptimeDay": "60.10%",
-    "uptimeWeek": "94.30%",
-    "uptimeMonth": "98.04%",
-    "uptimeYear": "97.33%",
+    "status": "up",
+    "uptime": "77.66%",
+    "uptimeDay": "39.29%",
+    "uptimeWeek": "91.33%",
+    "uptimeMonth": "97.35%",
+    "uptimeYear": "97.27%",
     "time": 671,
-    "timeDay": 0,
-    "timeWeek": 366,
-    "timeMonth": 315,
-    "timeYear": 738,
+    "timeDay": 347,
+    "timeWeek": 363,
+    "timeMonth": 316,
+    "timeYear": 737,
     "dailyMinutesDown": {
       "2026-03-10": 59,
       "2026-05-15": 83,
@@ -29,7 +29,7 @@
       "2026-10-20": 1440,
       "2026-10-19": 595,
       "2026-11-21": 285,
-      "2026-12-14": 575
+      "2026-12-14": 874
     }
   },
   {
@@ -37,16 +37,16 @@
     "url": "https://mark.athe.re/",
     "icon": "https://icons.duckduckgo.com/ip3/mark.athe.re.ico",
     "slug": "bookmark-service",
-    "status": "down",
-    "uptime": "97.43%",
-    "uptimeDay": "60.75%",
-    "uptimeWeek": "94.39%",
-    "uptimeMonth": "98.08%",
-    "uptimeYear": "97.43%",
+    "status": "up",
+    "uptime": "97.36%",
+    "uptimeDay": "39.94%",
+    "uptimeWeek": "91.42%",
+    "uptimeMonth": "97.40%",
+    "uptimeYear": "97.36%",
     "time": 969,
-    "timeDay": 0,
-    "timeWeek": 648,
-    "timeMonth": 544,
+    "timeDay": 739,
+    "timeWeek": 661,
+    "timeMonth": 550,
     "timeYear": 969,
     "dailyMinutesDown": {
       "2026-05-15": 83,
@@ -61,7 +61,7 @@
       "2026-10-22": 1440,
       "2026-10-21": 1440,
       "2026-11-21": 275,
-      "2026-12-14": 565
+      "2026-12-14": 865
     }
   }
 ]
